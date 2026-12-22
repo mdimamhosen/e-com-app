@@ -80,8 +80,8 @@
     "yocto-queue": "^0.1.0"
   },
   "scripts": {
-    "build": "node init && npm install --prefix backend && npm install --prefix admin && npm run build --prefix admin",
-    "start": "node init && concurrently \"npm run start --prefix backend\" \"npm run dev --prefix admin\""
+    "build": "npm install --prefix backend && npm install --prefix admin && npm run build --prefix admin",
+    "start": "concurrently \"npm run start --prefix backend\" \"npm run dev --prefix admin\""
   },
   "keywords": [],
   "author": "",
